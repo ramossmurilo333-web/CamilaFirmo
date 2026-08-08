@@ -1,0 +1,1043 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Camila Firmo | Nutricionista</title>
+<meta name="description" content="Acompanhamento nutricional individualizado para homens e mulheres que desejam melhorar seus hábitos alimentares, cuidar da saúde e buscar o emagrecimento de forma consciente e realista.">
+
+<meta property="og:title" content="Camila Firmo | Nutricionista">
+<meta property="og:description" content="Cuide da sua saúde através de uma alimentação que faça sentido para você.">
+<meta property="og:type" content="website">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,500&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+  :root{
+    --olive:#4A5D2E;
+    --olive-dark:#354420;
+    --olive-soft:rgba(74,93,46,0.1);
+    --cream:#EBDCCB;
+    --cream-deep:#F1E7D6;
+    --gold:#C9A24B;
+    --ink:#3A362E;
+    --ink-soft:#6E6759;
+    --white:#FFFFFF;
+  }
+
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    font-family:'Montserrat', sans-serif;
+    background:var(--cream);
+    color:var(--ink);
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+  }
+  h1,h2,h3,.font-display{
+    font-family:'Cormorant Garamond', serif;
+    font-weight:500;
+    color:var(--ink);
+  }
+  a{ text-decoration:none; color:inherit; }
+  img{ display:block; max-width:100%; }
+  button{ font-family:inherit; }
+  ::selection{ background:rgba(201,162,75,.25); }
+
+  .container{
+    width:100%;
+    max-width:1180px;
+    margin:0 auto;
+    padding:0 24px;
+  }
+  .eyebrow{
+    font-size:11.5px;
+    letter-spacing:.22em;
+    text-transform:uppercase;
+    font-weight:700;
+    color:var(--olive);
+  }
+  .gold-rule{
+    width:44px;
+    height:1px;
+    background:var(--gold);
+    margin:18px 0;
+  }
+  .gold-rule.center{ margin-left:auto; margin-right:auto; }
+
+  .reveal{
+    opacity:0;
+    transform:translateY(24px);
+    transition:opacity .8s cubic-bezier(.2,.6,.2,1), transform .8s cubic-bezier(.2,.6,.2,1);
+  }
+  .reveal.in-view{ opacity:1; transform:translateY(0); }
+  .reveal-delay-1{ transition-delay:.1s; }
+  .reveal-delay-2{ transition-delay:.2s; }
+  .reveal-delay-3{ transition-delay:.3s; }
+  .reveal-delay-4{ transition-delay:.4s; }
+
+  @media (prefers-reduced-motion: reduce){
+    .reveal{ transition:none !important; opacity:1 !important; transform:none !important; }
+  }
+
+  /* ---------------- Header ---------------- */
+  header{
+    position:fixed;
+    top:0; left:0; right:0;
+    z-index:100;
+    transition:background .35s ease, box-shadow .35s ease, padding .35s ease;
+  }
+  header.scrolled{
+    background:rgba(248,241,231,.95);
+    backdrop-filter:blur(10px);
+    -webkit-backdrop-filter:blur(10px);
+    box-shadow:0 4px 20px rgba(58,54,46,.08);
+  }
+  .nav-wrap{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:24px 0;
+    transition:padding .3s ease;
+  }
+  header.scrolled .nav-wrap{ padding:16px 0; }
+  .brand{ line-height:1.2; }
+  .brand .name{
+    font-family:'Cormorant Garamond',serif;
+    font-size:22px;
+    font-weight:600;
+    color:var(--ink);
+  }
+  .brand .role{
+    font-size:10.5px;
+    letter-spacing:.14em;
+    text-transform:uppercase;
+    color:var(--olive);
+    font-weight:700;
+  }
+  nav.main-nav{ display:flex; gap:34px; }
+  nav.main-nav a{
+    font-size:13px;
+    font-weight:600;
+    color:var(--ink);
+    position:relative;
+    padding-bottom:4px;
+  }
+  nav.main-nav a::after{
+    content:'';
+    position:absolute; left:0; bottom:0;
+    width:0%; height:2px;
+    background:var(--olive);
+    transition:width .3s ease;
+  }
+  nav.main-nav a:hover::after{ width:100%; }
+
+  .btn{
+    display:inline-flex;
+    align-items:center;
+    gap:10px;
+    font-size:13.5px;
+    font-weight:600;
+    padding:14px 28px;
+    border-radius:999px;
+    cursor:pointer;
+    transition:all .3s ease;
+    white-space:nowrap;
+    border:1px solid transparent;
+  }
+  .btn-olive{
+    background:var(--olive);
+    color:#fff;
+  }
+  .btn-olive:hover{
+    background:var(--olive-dark);
+    transform:translateY(-2px);
+    box-shadow:0 12px 26px rgba(74,93,46,.35);
+  }
+  .btn-outline{
+    background:transparent;
+    border:1.5px solid var(--olive);
+    color:var(--olive);
+  }
+  .btn-outline:hover{
+    background:var(--olive);
+    color:#fff;
+  }
+  .btn-whatsapp{
+    background:var(--olive);
+    color:#fff;
+    border:1px solid var(--olive-dark);
+    box-shadow:0 8px 20px rgba(74,93,46,.25);
+  }
+  .btn-whatsapp:hover{
+    background:var(--olive-dark);
+    transform:translateY(-2px);
+    box-shadow:0 12px 26px rgba(53,68,32,.35);
+  }
+
+  .hamburger{
+    display:none;
+    flex-direction:column;
+    gap:5px;
+    cursor:pointer;
+    z-index:200;
+  }
+  .hamburger span{ width:23px; height:2px; background:var(--ink); transition:all .3s ease; }
+  .hamburger.open span:nth-child(1){ transform:translateY(7px) rotate(45deg); }
+  .hamburger.open span:nth-child(2){ opacity:0; }
+  .hamburger.open span:nth-child(3){ transform:translateY(-7px) rotate(-45deg); }
+
+  .mobile-menu{
+    position:fixed; inset:0;
+    background:var(--cream);
+    z-index:150;
+    display:flex; flex-direction:column;
+    align-items:center; justify-content:center;
+    gap:28px;
+    transform:translateY(-100%);
+    transition:transform .45s cubic-bezier(.65,0,.35,1);
+  }
+  .mobile-menu.open{ transform:translateY(0); }
+  .mobile-menu a{ font-family:'Cormorant Garamond',serif; font-size:26px; font-weight:600; color:var(--ink); }
+
+  /* ---------------- Hero ---------------- */
+  .hero{
+    position:relative;
+    padding:168px 0 100px;
+  }
+  .hero-grid{
+    display:grid;
+    grid-template-columns:1.05fr 1fr;
+    gap:60px;
+    align-items:center;
+  }
+
+  .hero-text h1{
+    font-size:clamp(32px,4vw,48px);
+    line-height:1.25;
+    margin:16px 0 22px;
+  }
+  .hero-text p.sub{
+    font-size:16px;
+    line-height:1.8;
+    color:var(--ink-soft);
+    max-width:480px;
+    margin-bottom:34px;
+  }
+  .hero-photo{
+    position:relative;
+    border-radius:14px;
+    overflow:hidden;
+    aspect-ratio:4/5;
+    box-shadow:0 30px 60px rgba(58,54,46,.14);
+    border:2px solid var(--cream-deep);
+  }
+  .hero-photo img{ width:100%; height:100%; object-fit:cover; }
+  .hero-photo::after{
+    content:'';
+    position:absolute; inset:14px;
+    border:1px solid rgba(255,255,255,.5);
+    border-radius:8px;
+    pointer-events:none;
+  }
+
+  /* ---------------- Sections shared ---------------- */
+  section{ padding:110px 0; }
+  .bg-deep{ background:var(--cream-deep); }
+  .section-head{ max-width:600px; margin-bottom:56px; }
+  .section-head.center{ margin-left:auto; margin-right:auto; text-align:center; }
+  .section-head h2{
+    font-size:clamp(28px,3.4vw,40px);
+    line-height:1.25;
+  }
+  .section-head p{
+    margin-top:18px;
+    color:var(--ink-soft);
+    font-size:15.5px;
+    line-height:1.8;
+  }
+
+  /* ---------------- Sobre mim ---------------- */
+  .sobre-grid{
+    display:grid;
+    grid-template-columns:1fr 1.05fr;
+    gap:72px;
+    align-items:center;
+  }
+  .sobre-photo{
+    border-radius:14px;
+    overflow:hidden;
+    aspect-ratio:4/5;
+    box-shadow:0 24px 50px rgba(58,54,46,.1);
+    border:2px solid var(--cream-deep);
+  }
+  .sobre-photo img{ width:100%; height:100%; object-fit:cover; }
+  .sobre-text h2{
+    font-size:clamp(26px,3.2vw,36px);
+    margin:12px 0 22px;
+    line-height:1.3;
+  }
+  .sobre-text p{
+    color:var(--ink-soft);
+    font-size:15.5px;
+    line-height:1.85;
+    margin-bottom:16px;
+  }
+
+  /* ---------------- Experiência ---------------- */
+  .exp-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:70px;
+    align-items:center;
+  }
+  .exp-photos{
+    position:relative;
+    height:460px;
+  }
+  .exp-photo{
+    position:absolute;
+    border-radius:12px;
+    overflow:hidden;
+    box-shadow:0 24px 50px rgba(58,54,46,.14);
+  }
+  .exp-photo img{ width:100%; height:100%; object-fit:cover; }
+  .exp-photo.p1{
+    width:62%; height:78%;
+    top:0; left:0;
+  }
+  .exp-photo.p2{
+    width:52%; height:56%;
+    bottom:0; right:0;
+    border:5px solid var(--cream-deep);
+  }
+  .exp-text h2{
+    font-size:clamp(26px,3.2vw,36px);
+    margin:12px 0 22px;
+    line-height:1.3;
+  }
+  .exp-text p{
+    color:var(--ink-soft);
+    font-size:15.5px;
+    line-height:1.85;
+  }
+
+  /* ---------------- Etapas ---------------- */
+  .etapas-top{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:70px;
+    align-items:center;
+    margin-bottom:70px;
+  }
+  .etapas-photo{
+    border-radius:14px;
+    overflow:hidden;
+    aspect-ratio:5/4;
+    box-shadow:0 24px 50px rgba(58,54,46,.1);
+    border:2px solid var(--cream-deep);
+  }
+  .etapas-photo img{ width:100%; height:100%; object-fit:cover; }
+
+  .steps-row{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:0;
+    position:relative;
+  }
+  .steps-row::before{
+    content:'';
+    position:absolute;
+    top:22px; left:6%; right:6%;
+    height:2px;
+    background:linear-gradient(90deg, transparent, var(--olive) 15%, var(--olive) 85%, transparent);
+    opacity:.4;
+  }
+  .step{
+    position:relative;
+    padding:0 22px;
+    text-align:left;
+  }
+  .step-num{
+    font-family:'Cormorant Garamond',serif;
+    font-size:42px;
+    font-weight:700;
+    color:var(--olive);
+    line-height:1;
+    margin-bottom:18px;
+    position:relative;
+    z-index:2;
+    background:var(--cream);
+    display:inline-block;
+    padding-right:10px;
+  }
+  .step h3{ font-size:20px; margin-bottom:10px; letter-spacing:.02em; }
+  .step p{ font-size:13.5px; color:var(--ink-soft); line-height:1.7; }
+
+  .wa-callout{
+    text-align:center;
+    margin-top:64px;
+    padding:40px 24px;
+    background:var(--white);
+    border-radius:16px;
+    border:1px solid rgba(74,93,46,0.15);
+    box-shadow:0 12px 30px rgba(58,54,46,0.05);
+  }
+  .wa-callout p{
+    font-family:'Cormorant Garamond',serif;
+    font-size:24px;
+    font-weight:600;
+    margin-bottom:22px;
+    color:var(--ink);
+  }
+
+  /* ---------------- Certificados ---------------- */
+  .cert-grid{
+    display:grid;
+    grid-template-columns:1.3fr 1fr;
+    gap:20px;
+  }
+  .cert-small-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:20px;
+  }
+  .cert-card{
+    position:relative;
+    border-radius:12px;
+    overflow:hidden;
+    background:var(--white);
+    border:1px dashed var(--olive);
+    cursor:pointer;
+    transition:transform .3s ease, box-shadow .3s ease;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    padding:10px;
+    aspect-ratio:4/5;
+  }
+  .cert-card:hover{
+    transform:translateY(-5px);
+    box-shadow:0 20px 40px rgba(58,54,46,.15);
+    border-color:var(--gold);
+  }
+  .cert-card.large{ aspect-ratio:auto; }
+  .cert-card img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    border-radius:8px;
+  }
+  .cert-ic{
+    width:46px; height:46px;
+    border-radius:50%;
+    background:var(--cream-deep);
+    color:var(--olive);
+    display:flex; align-items:center; justify-content:center;
+    margin-bottom:16px;
+  }
+  .cert-card h5{ font-size:14.5px; font-weight:600; margin-bottom:6px; }
+  .cert-card span{ font-size:11.5px; color:var(--ink-soft); font-style:italic; }
+
+  /* ---------------- Lightbox Ampliada (Foto Real) ---------------- */
+  .lightbox{
+    position:fixed; inset:0;
+    background:rgba(30, 28, 24, 0.88);
+    backdrop-filter:blur(6px);
+    -webkit-backdrop-filter:blur(6px);
+    z-index:400;
+    display:none;
+    align-items:center;
+    justify-content:center;
+    padding:20px;
+  }
+  .lightbox.open{ display:flex; }
+  .lightbox-box{
+    position:relative;
+    max-width:90vw;
+    max-height:90vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+  }
+  .lightbox-box img{
+    max-width:100%;
+    max-height:85vh;
+    border-radius:10px;
+    box-shadow:0 15px 40px rgba(0,0,0,0.5);
+    object-fit:contain;
+  }
+  .lightbox-close{
+    position:absolute;
+    top:-18px;
+    right:-18px;
+    width:40px;
+    height:40px;
+    background:var(--olive);
+    color:#fff;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:22px;
+    cursor:pointer;
+    box-shadow:0 4px 12px rgba(0,0,0,0.3);
+    transition:transform .2s ease, background .2s ease;
+    border:2px solid var(--white);
+    z-index:10;
+  }
+  .lightbox-close:hover{
+    background:var(--olive-dark);
+    transform:scale(1.1);
+  }
+
+  /* ---------------- FAQ ---------------- */
+  .faq-item{ border-bottom:1px solid rgba(58,54,46,.12); }
+  .faq-q{
+    width:100%;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:20px;
+    padding:24px 2px;
+    background:none;
+    border:none;
+    cursor:pointer;
+    text-align:left;
+    font-family:'Cormorant Garamond',serif;
+    font-size:20px;
+    font-weight:600;
+    color:var(--ink);
+  }
+  .faq-icon{
+    flex-shrink:0;
+    width:30px; height:30px;
+    border-radius:50%;
+    background:var(--cream-deep);
+    color:var(--olive);
+    display:flex; align-items:center; justify-content:center;
+    transition:background .3s ease, color .3s ease;
+  }
+  .faq-icon svg{ transition:transform .35s cubic-bezier(.65,0,.35,1); }
+  .faq-item.open .faq-icon{ background:var(--olive); color:#fff; }
+  .faq-item.open .faq-icon svg{ transform:rotate(135deg); }
+  .faq-a{ max-height:0; overflow:hidden; transition:max-height .4s cubic-bezier(.2,.6,.2,1); }
+  .faq-a p{ padding:0 2px 24px; font-size:14.5px; color:var(--ink-soft); line-height:1.8; max-width:640px; }
+
+  /* ---------------- CTA final ---------------- */
+  .cta-final{
+    text-align:center;
+    max-width:680px;
+    margin:0 auto;
+    padding:40px 20px;
+  }
+  .cta-final h2{ font-size:clamp(28px,3.6vw,38px); line-height:1.3; margin-bottom:18px; }
+  .cta-final p{ font-size:16px; color:var(--ink-soft); line-height:1.8; margin-bottom:32px; }
+  .back-top{
+    display:inline-flex;
+    align-items:center;
+    gap:10px;
+    font-size:12.5px;
+    letter-spacing:.12em;
+    text-transform:uppercase;
+    font-weight:700;
+    color:var(--olive);
+    border-bottom:1px solid var(--gold);
+    padding-bottom:6px;
+    margin-top:36px;
+  }
+
+  /* ---------------- Footer ---------------- */
+  footer{
+    background:var(--ink);
+    color:var(--cream);
+    padding-top:64px;
+  }
+  .footer-grid{
+    display:grid;
+    grid-template-columns:1.2fr 1fr 1fr;
+    gap:50px;
+    padding-bottom:44px;
+    border-bottom:1px solid rgba(248,241,231,.14);
+  }
+  .footer-name{
+    font-family:'Cormorant Garamond',serif;
+    font-size:24px;
+    font-weight:600;
+    color:var(--cream);
+    line-height:1.1;
+  }
+  .footer-role{
+    font-size:11px;
+    letter-spacing:.14em;
+    text-transform:uppercase;
+    color:var(--gold);
+    font-weight:600;
+    margin-top:4px;
+  }
+  .footer-col h5{
+    font-size:11px;
+    letter-spacing:.14em;
+    text-transform:uppercase;
+    font-weight:700;
+    margin-bottom:18px;
+    color:rgba(248,241,231,.5);
+  }
+  .footer-col a{
+    display:inline-flex;
+    align-items:center;
+    gap:10px;
+    font-size:14px;
+    color:rgba(248,241,231,.85);
+    margin-bottom:14px;
+    transition:color .25s ease;
+  }
+  .footer-col a:hover{ color:#fff; }
+  .footer-social-ic{
+    width:28px; height:28px;
+    border-radius:50%;
+    background:rgba(248,241,231,0.1);
+    display:flex; align-items:center; justify-content:center;
+    color:var(--gold);
+    flex-shrink:0;
+    transition:background .3s ease;
+  }
+  .footer-col a:hover .footer-social-ic{
+    background:var(--olive);
+    color:#fff;
+  }
+
+  .footer-bottom{
+    padding:22px 0;
+    text-align:center;
+  }
+  .footer-bottom p{ font-size:12px; color:rgba(248,241,231,.45); }
+
+  /* ---------------- Responsive ---------------- */
+  @media (max-width:980px){
+    nav.main-nav{ display:none; }
+    .hamburger{ display:flex; }
+
+    .hero{ padding:132px 0 70px; }
+    .hero-grid{ grid-template-columns:1fr; gap:44px; }
+    .hero-text{ order:1; }
+    .hero-photo{ order:2; max-width:420px; margin:0 auto; }
+
+    .sobre-grid{ grid-template-columns:1fr; gap:44px; }
+    .sobre-photo{ max-width:400px; margin:0 auto; order:-1; }
+
+    .exp-grid{ grid-template-columns:1fr; gap:44px; }
+    .exp-photos{ height:380px; max-width:420px; margin:0 auto; width:100%; }
+
+    .etapas-top{ grid-template-columns:1fr; gap:36px; }
+    .etapas-photo{ max-width:400px; margin:0 auto; }
+    .steps-row{ grid-template-columns:1fr; gap:36px; }
+    .steps-row::before{ display:none; }
+    .step-num{ background:transparent; padding-right:0; }
+
+    .cert-grid{ grid-template-columns:1fr; }
+    .cert-small-grid{ grid-template-columns:1fr 1fr; }
+
+    .footer-grid{ grid-template-columns:1fr 1fr; }
+  }
+
+  @media (max-width:640px){
+    section{ padding:76px 0; }
+    .section-head{ margin-bottom:40px; }
+    .hero{ padding:116px 0 54px; }
+    .cert-small-grid{ grid-template-columns:1fr 1fr; }
+    .footer-grid{ grid-template-columns:1fr; gap:34px; }
+    .btn{ width:100%; justify-content:center; }
+    .wa-callout .btn{ width:100%; }
+    .lightbox-close{ top:-12px; right:-12px; width:34px; height:34px; font-size:18px; }
+  }
+
+  :focus-visible{ outline:2px solid var(--olive); outline-offset:3px; }
+</style>
+</head>
+<body>
+
+<!-- ================= HEADER ================= -->
+<header id="site-header">
+  <div class="container nav-wrap">
+    <a href="#" class="brand">
+      <div class="name">Camila Firmo</div>
+      <div class="role">Nutricionista</div>
+    </a>
+
+    <nav class="main-nav">
+      <a href="#sobre">Sobre mim</a>
+      <a href="#experiencia">Experiência</a>
+      <a href="#acompanhamento">Acompanhamento</a>
+      <a href="#certificados">Certificados</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+
+    <div class="hamburger" id="hamburger" role="button" tabindex="0" aria-label="Abrir menu">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+</header>
+
+<!-- ================= MOBILE MENU ================= -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#sobre" class="mobile-link">Sobre mim</a>
+  <a href="#experiencia" class="mobile-link">Experiência</a>
+  <a href="#acompanhamento" class="mobile-link">Acompanhamento</a>
+  <a href="#certificados" class="mobile-link">Certificados</a>
+  <a href="#faq" class="mobile-link">FAQ</a>
+</div>
+
+<!-- ================= HERO ================= -->
+<section class="hero">
+  <div class="container hero-grid">
+    <div class="hero-text reveal in-view">
+      <p class="eyebrow">Nutrição • Saúde • Equilíbrio</p>
+      <h1>Cuide da sua saúde através de uma alimentação que faça sentido para você.</h1>
+      <p class="sub">Acompanhamento nutricional individualizado para homens e mulheres que desejam melhorar seus hábitos alimentares, cuidar da saúde e buscar o emagrecimento de forma consciente e realista.</p>
+      <a href="#sobre" class="btn btn-outline">Conhecer meu trabalho</a>
+    </div>
+
+    <div class="hero-photo reveal in-view reveal-delay-2">
+      <img src="hero-photo reveal in-view reveal-delay-2.jpeg" alt="Camila Firmo, nutricionista">
+    </div>
+  </div>
+</section>
+
+<!-- ================= SOBRE MIM ================= -->
+<section id="sobre">
+  <div class="container sobre-grid">
+    <div class="sobre-photo reveal">
+      <img src="sobre-photo reveal.jpeg" alt="Camila Firmo">
+    </div>
+
+    <div class="sobre-text reveal reveal-delay-2">
+      <p class="eyebrow">Sobre mim</p>
+      <h2>Sobre mim</h2>
+      <div class="gold-rule"></div>
+      <p>Sou Camila Firmo, nutricionista, e acredito que uma alimentação equilibrada deve fazer parte da vida real.</p>
+      <p>Meu trabalho é ajudar cada pessoa a compreender melhor sua alimentação e desenvolver hábitos mais saudáveis, respeitando sua rotina, seus objetivos e suas necessidades.</p>
+      <p>Através de um acompanhamento individualizado, busco construir estratégias que sejam possíveis de aplicar no dia a dia e que contribuam para uma relação mais consciente com a alimentação.</p>
+      <a href="#experiencia" class="btn btn-outline" style="margin-top:10px;">Conhecer meu trabalho</a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= EXPERIÊNCIA ================= -->
+<section class="bg-deep" id="experiencia">
+  <div class="container exp-grid">
+    <div class="exp-photos reveal">
+      <div class="exp-photo p1">
+        <img src="exp-photo p1.jpeg" alt="Atendimento clínico">
+      </div>
+      <div class="exp-photo p2">
+        <img src="exp-photo p2.jpeg" alt="Rotina profissional">
+      </div>
+    </div>
+
+    <div class="exp-text reveal reveal-delay-2">
+      <p class="eyebrow">Experiência</p>
+      <h2>Experiência profissional</h2>
+      <div class="gold-rule"></div>
+      <p>Nutricionista formada, com experiência em atendimento clínico, Nutrição Hospitalar e Unidades de Alimentação e Nutrição (UAN).</p>
+      <p style="margin-top:16px;">Possuo vivência em atendimento ao paciente, acompanhamento nutricional, rotinas hospitalares e gestão de processos relacionados à alimentação coletiva.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ETAPAS DO ACOMPANHAMENTO ================= -->
+<section id="acompanhamento">
+  <div class="container">
+    <div class="etapas-top">
+      <div class="reveal">
+        <p class="eyebrow">Acompanhamento</p>
+        <h2>Como funciona o acompanhamento</h2>
+        <div class="gold-rule"></div>
+        <p style="color:var(--ink-soft); font-size:15.5px; line-height:1.8;">Cada pessoa possui uma rotina, necessidades e objetivos diferentes. Por isso, o acompanhamento é construído de forma individualizada.</p>
+      </div>
+      <div class="etapas-photo reveal reveal-delay-2">
+        <img src="etapas-photo reveal reveal-delay-2.jpeg" alt="Atendimento nutricional">
+      </div>
+    </div>
+
+    <div class="steps-row">
+      <div class="step reveal reveal-delay-1">
+        <div class="step-num">01</div>
+        <h3>Conhecer</h3>
+        <p>O primeiro passo é entender sua rotina, seus hábitos alimentares, seus objetivos e suas necessidades.</p>
+      </div>
+      <div class="step reveal reveal-delay-2">
+        <div class="step-num">02</div>
+        <h3>Avaliar</h3>
+        <p>A partir das informações da consulta, são identificados os principais pontos que podem ser trabalhados durante o acompanhamento.</p>
+      </div>
+      <div class="step reveal reveal-delay-3">
+        <div class="step-num">03</div>
+        <h3>Planejar</h3>
+        <p>São definidas estratégias nutricionais de acordo com sua realidade e seus objetivos.</p>
+      </div>
+      <div class="step reveal reveal-delay-4">
+        <div class="step-num">04</div>
+        <h3>Acompanhar</h3>
+        <p>Durante o processo, a evolução é acompanhada e as estratégias podem ser ajustadas quando necessário.</p>
+      </div>
+    </div>
+
+    <div class="wa-callout reveal">
+      <p>Quer agendar uma consulta ou tirar dúvidas?</p>
+      <a href="https://api.whatsapp.com/qr/DAXC25G33GAUL1?autoload=1&app_absent=0" target="_blank" rel="noopener" class="btn btn-whatsapp">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+        Falar com a Camila pelo WhatsApp
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CERTIFICADOS ================= -->
+<section class="bg-deep" id="certificados">
+  <div class="container">
+    <div class="section-head center reveal">
+      <p class="eyebrow">Formação</p>
+      <h2>Formação e atualização profissional</h2>
+      <div class="gold-rule center"></div>
+      <p>A busca por conhecimento e atualização faz parte da minha atuação profissional. Aqui, apresento alguns dos certificados e formações que fazem parte da minha trajetória.</p>
+    </div>
+
+    <div class="cert-grid reveal">
+      <div class="cert-card large" data-cert="1">
+        <div class="cert-ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg></div>
+        <h5>Certificado em destaque</h5>
+        <img src="certificado1.jpeg" alt="Certificado 1">
+      </div>
+
+      <div class="cert-small-grid">
+        <div class="cert-card" data-cert="2">
+          <div class="cert-ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg></div>
+          <h5>Certificado 2</h5>
+          <img src="certificado2.jpeg" alt="Certificado 1">
+        </div>
+        <div class="cert-card" data-cert="3">
+          <div class="cert-ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg></div>
+          <h5>Certificado 3</h5>
+          <img src="certificado3.jpeg" alt="Certificado 1">
+        </div>
+        <div class="cert-card" data-cert="4">
+          <div class="cert-ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg></div>
+          <h5>Certificado 4</h5>
+          <img src="certificado4.jpeg" alt="Certificado 1">
+        </div>
+        <div class="cert-card" data-cert="5">
+          <div class="cert-ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg></div>
+          <img src="certificado5.jpeg" alt="Certificado 1">
+          <span>Substituir por imagem real</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Lightbox (Visualização da foto real ampliada) -->
+<div class="lightbox" id="lightbox">
+  <div class="lightbox-box">
+    <span class="lightbox-close" id="lightbox-close">&times;</span>
+    <img id="lightbox-img" src="" alt="Certificado em tamanho ampliado">
+  </div>
+</div>
+
+<!-- ================= FAQ ================= -->
+<section class="bg-deep" id="faq">
+  <div class="container" style="max-width:800px;">
+    <div class="section-head center reveal">
+      <p class="eyebrow">Dúvidas</p>
+      <h2>Perguntas frequentes</h2>
+      <div class="gold-rule center"></div>
+    </div>
+
+    <div class="faq-list reveal">
+      <div class="faq-item">
+        <button class="faq-q">O atendimento é presencial ou online?
+          <span class="faq-icon"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg></span>
+        </button>
+        <div class="faq-a"><p>Os atendimentos são realizados tanto de forma presencial quanto online, permitindo que você escolha a modalidade que melhor se adapta à sua rotina.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">Quanto tempo dura a consulta?
+          <span class="faq-icon"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg></span>
+        </button>
+        <div class="faq-a"><p>A consulta tem duração média de 1 hora e 20 minutos, proporcionando um momento tranquilo para conhecer sua rotina, entender seus objetivos e conversar sobre o seu acompanhamento.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">O acompanhamento é individualizado?
+          <span class="faq-icon"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg></span>
+        </button>
+        <div class="faq-a"><p>Sim. O acompanhamento é pensado de acordo com as necessidades, objetivos, rotina e características de cada paciente.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">O acompanhamento é apenas para quem quer emagrecer?
+          <span class="faq-icon"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg></span>
+        </button>
+        <div class="faq-a"><p>Não. O acompanhamento também pode ser voltado à reeducação alimentar, promoção da saúde e prevenção, de acordo com as necessidades e objetivos de cada pessoa.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">Como funciona a primeira consulta?
+          <span class="faq-icon"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg></span>
+        </button>
+        <div class="faq-a"><p>A primeira consulta é um momento para conhecer melhor sua rotina, hábitos alimentares, objetivos e necessidades. A partir dessa avaliação, são definidos os próximos passos do acompanhamento.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">Preciso seguir uma dieta restritiva?
+          <span class="faq-icon"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg></span>
+        </button>
+        <div class="faq-a"><p>O acompanhamento busca trabalhar estratégias alimentares adequadas à realidade de cada paciente. As orientações são definidas individualmente, de acordo com as necessidades e objetivos identificados durante o atendimento.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">Como faço para agendar?
+          <span class="faq-icon"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg></span>
+        </button>
+        <div class="faq-a"><p>Entre em contato pelo WhatsApp para tirar suas dúvidas e consultar os horários disponíveis.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CTA FINAL ================= -->
+<section>
+  <div class="container">
+    <div class="cta-final reveal">
+      <p class="eyebrow">Para finalizar</p>
+      <h2>Comece a cuidar da sua alimentação com mais consciência.</h2>
+      <div class="gold-rule center"></div>
+      <p>Conheça o acompanhamento nutricional e descubra uma abordagem pensada para você.</p>
+      <a href="https://api.whatsapp.com/qr/DAXC25G33GAUL1?autoload=1&app_absent=0" target="_blank" rel="noopener" class="btn btn-whatsapp" style="margin-bottom: 20px;">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+        Falar com a Camila pelo WhatsApp
+      </a>
+      <br>
+      <a href="#" class="back-top">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+        Voltar ao início da página
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-name">Camila Firmo</div>
+        <div class="footer-role">Nutricionista</div>
+      </div>
+
+      <div class="footer-col">
+        <h5>Navegação</h5>
+        <a href="#sobre">Sobre mim</a><br>
+        <a href="#experiencia">Experiência</a><br>
+        <a href="#acompanhamento">Acompanhamento</a><br>
+        <a href="#certificados">Certificados</a><br>
+        <a href="#faq">FAQ</a>
+      </div>
+
+      <div class="footer-col">
+        <h5>Contato &amp; Redes</h5>
+        <a href="https://wa.me/5500000000000?text=Ol%C3%A1%2C%20Camila%20Firmo!%20Vim%20pelo%20seu%20site%20e%20gostaria%20de%20conhecer%20melhor%20o%20acompanhamento%20nutricional%20e%20tirar%20algumas%20d%C3%BAvidas.%20Podemos%20conversar%3F" target="_blank" rel="noopener">
+          <div class="footer-social-ic">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+          </div>
+          WhatsApp
+        </a><br>
+        <a href="https://instagram.com/camilafirmo" target="_blank" rel="noopener">
+          <div class="footer-social-ic">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          </div>
+          Instagram
+        </a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2026 Camila Firmo. Todos os direitos reservados.</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const header = document.getElementById('site-header');
+  const onScroll = () => {
+    if (window.scrollY > 30) header.classList.add('scrolled');
+    else header.classList.remove('scrolled');
+  };
+  document.addEventListener('scroll', onScroll, { passive:true });
+  onScroll();
+
+  const hamburger = document.getElementById('hamburger');
+  const mobileMenu = document.getElementById('mobileMenu');
+  const toggleMenu = () => {
+    hamburger.classList.toggle('open');
+    mobileMenu.classList.toggle('open');
+    document.body.style.overflow = mobileMenu.classList.contains('open') ? 'hidden' : '';
+  };
+  hamburger.addEventListener('click', toggleMenu);
+  hamburger.addEventListener('keydown', (e) => { if(e.key==='Enter' || e.key===' ') toggleMenu(); });
+  document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', toggleMenu));
+
+  document.querySelectorAll('.faq-item').forEach(item => {
+    const q = item.querySelector('.faq-q');
+    const a = item.querySelector('.faq-a');
+    q.addEventListener('click', () => {
+      const isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item.open').forEach(other => {
+        if (other !== item) {
+          other.classList.remove('open');
+          other.querySelector('.faq-a').style.maxHeight = null;
+        }
+      });
+      if (isOpen) {
+        item.classList.remove('open');
+        a.style.maxHeight = null;
+      } else {
+        item.classList.add('open');
+        a.style.maxHeight = a.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* --- Script da foto ampliada do certificado --- */
+  const lightbox = document.getElementById('lightbox');
+  const lightboxImg = document.getElementById('lightbox-img');
+  const lightboxClose = document.getElementById('lightbox-close');
+
+  document.querySelectorAll('.cert-card').forEach(card => {
+    card.addEventListener('click', () => {
+      const img = card.querySelector('img');
+      if (img) {
+        lightboxImg.src = img.src;
+        lightbox.classList.add('open');
+      }
+    });
+  });
+
+  lightboxClose.addEventListener('click', () => lightbox.classList.remove('open'));
+  lightbox.addEventListener('click', (e) => { 
+    if (e.target === lightbox || e.target === lightboxClose) lightbox.classList.remove('open'); 
+  });
+
+  const revealEls = document.querySelectorAll('.reveal');
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('in-view');
+        io.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.12, rootMargin: '0px 0px -60px 0px' });
+  revealEls.forEach(el => io.observe(el));
+</script>
+
+</body>
+</html>
